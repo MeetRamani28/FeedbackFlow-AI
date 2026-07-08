@@ -1,0 +1,6 @@
+fastapi[standard]
+langchain
+langchain-mistralai
+pydantic
+python-dotenv
+requests
